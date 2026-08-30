@@ -1,188 +1,618 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Panzo &mdash; Privacy Policy</title>
-    <style>
-        :root {
-            --bg: #fafafa;
-            --fg: #222;
-            --muted: #555;
-            --accent: #b34a2a;
-            --border: #e5e5e5;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panzo — Free Top-Down Tank Battle Game for Android</title>
+
+<meta name="description" content="Panzo is a free top-down tank shooter for Android: 100+ handcrafted levels across multiple worlds, twin-stick touch controls, gamepad support, exploding barrels, laser and rocket pickups. Play offline, no account needed.">
+<meta name="keywords" content="Panzo, tank game, tank games, top-down shooter, tank shooter, android tank game, free tank game, offline tank game, 2D tank battle, panzer game, arcade tank game, twin-stick shooter, mobile tank war game, tank combat game, level based shooter, gamepad android game, libGDX game, indie tank game, tank battle offline, best free tank games android">
+<meta name="author" content="Anas Altair">
+<meta name="theme-color" content="#412c17">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://anastr.github.io/Panzo/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panzo">
+<meta property="og:title" content="Panzo — Free Top-Down Tank Battle Game for Android">
+<meta property="og:description" content="Command a tank through 100+ handcrafted levels. Blow up barrels, grab the laser gun, out-drive rocket turrets. Free on Android, plays offline.">
+<meta property="og:url" content="https://anastr.github.io/Panzo/">
+<meta property="og:image" content="https://anastr.github.io/Panzo/assets/img/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Panzo gameplay: a player tank firing at enemy turrets in the Desert Storm world">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Panzo — Free Top-Down Tank Battle Game">
+<meta name="twitter:description" content="100+ handcrafted tank levels, exploding barrels, laser pickups and gamepad support. Free on Android.">
+<meta name="twitter:image" content="https://anastr.github.io/Panzo/assets/img/social-card.jpg">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" as="font" type="font/ttf" href="assets/fonts/xolonium.ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Panzo",
+      "alternateName": "Panzo Tank Battle",
+      "url": "https://anastr.github.io/Panzo/",
+      "image": "https://anastr.github.io/Panzo/assets/img/social-card.jpg",
+      "description": "Panzo is a free top-down tank battle game for Android with 100+ handcrafted levels across multiple worlds, twin-stick touch controls, gamepad support, destructible barrels and weapon pickups.",
+      "genre": ["Action", "Shooter", "Arcade", "Top-down shooter"],
+      "gamePlatform": ["Android", "Mobile"],
+      "playMode": "SinglePlayer",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android 6.0+",
+      "inLanguage": ["en", "ar", "hi", "ur"],
+      "author": { "@type": "Person", "name": "Anas Altair" },
+      "publisher": { "@type": "Person", "name": "Anas Altair" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://play.google.com/store/apps/details?id=com.github.anastr.panzo"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Panzo free to play?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Panzo is free to download and every level is included. Optional in-app items — a laser gun, a shield or an extra life — can be bought for a single level, but the whole campaign can be finished without spending anything." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Panzo work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The single-player campaign runs entirely on your device, so you can play on a plane, on the metro or with mobile data off." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many levels does Panzo have?",
+          "acceptedAnswer": { "@type": "Answer", "text": "More than 100 handcrafted levels across multiple worlds, with more in development. Each level is scored from one to three stars, and Green Valley unlocks once you have earned enough stars in Desert Storm." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play Panzo with a gamepad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Panzo supports Bluetooth and USB controllers: the left stick drives, the right stick aims and fires. Buttons are rebindable, stick deadzones are adjustable and vibration can be turned off." }
+        },
+        {
+          "@type": "Question",
+          "name": "What languages does Panzo support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "English, Arabic, Hindi and Urdu, including full right-to-left layout for Arabic and Urdu." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Android version does Panzo need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Android 6.0 (Marshmallow) or newer. Panzo is a lightweight 2D game built on libGDX, so it runs smoothly on older and low-end phones too." }
         }
-        * { box-sizing: border-box; }
-        html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            font-size: 16px;
-        }
-        main {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 48px 24px 96px;
-        }
-        header {
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 16px;
-            margin-bottom: 32px;
-        }
-        h1 {
-            font-size: 2rem;
-            margin: 0 0 8px;
-            color: var(--accent);
-        }
-        h2 {
-            font-size: 1.25rem;
-            margin-top: 32px;
-            margin-bottom: 8px;
-        }
-        p, ul { color: var(--fg); }
-        ul { padding-left: 22px; }
-        li { margin-bottom: 6px; }
-        a { color: var(--accent); }
-        .meta { color: var(--muted); font-size: 0.9rem; }
-        code { background: #eee; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
-        footer {
-            margin-top: 48px;
-            padding-top: 16px;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 0.85rem;
-        }
-    </style>
+      ]
+    }
+  ]
+}
+</script>
 </head>
+
 <body>
+
+<!-- ======================================================== HUD-style nav -->
+<header class="hud">
+    <div class="wrap hud-inner">
+        <a class="hud-brand" href="./">
+            <img src="assets/img/icon-192.png" alt="Panzo tank icon" width="38" height="38">
+            <span>PANZO</span>
+        </a>
+
+        <div class="hud-bars" aria-hidden="true">
+            <div class="bar"><i></i></div>
+            <div class="hud-hearts"><i></i><i></i><i></i></div>
+        </div>
+
+        <nav class="hud-nav" aria-label="Main">
+            <a href="#game">The Game</a>
+            <a href="#worlds">Worlds</a>
+            <a href="#arsenal">Arsenal</a>
+            <a href="#enemies">Enemies</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <a class="btn btn--sm" href="https://play.google.com/store/apps/details?id=com.github.anastr.panzo" rel="noopener">Play free</a>
+    </div>
+</header>
+
 <main>
-    <header>
-        <h1>Privacy Policy</h1>
-        <p class="meta">Panzo (the &ldquo;Game&rdquo;) &middot; Package <code>com.github.anastr.panzo</code></p>
-        <p class="meta">Last updated: June 11, 2026</p>
-    </header>
 
-    <p>
-        This Privacy Policy describes how Panzo (the &ldquo;Game&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;)
-        handles information when you install and play the Game on a mobile device.
-        By using the Game, you agree to the practices described below.
-    </p>
+<!-- ============================================================ hero ===== -->
+<section class="hero" id="top" style="padding-top:0">
+    <div class="hero-stage">
+        <canvas id="battlefield" aria-label="Interactive Panzo battlefield: drive the tank, aim with your pointer and fire" role="img"></canvas>
+        <div class="hero-scrim"></div>
 
-    <h2>1. Information we collect</h2>
-    <p>
-        We do not ask you to create an account, and we do not collect your name, email address,
-        phone number, or contacts. The Game itself does not directly collect personally identifiable
-        information about you.
-    </p>
-    <p>
-        The Game does use third-party services that may automatically collect limited technical
-        information to keep the Game running and improve it:
-    </p>
-    <ul>
-        <li>
-            <strong>Crash and stability data</strong> &mdash; via Firebase Crashlytics.
-            If the Game crashes, a report containing the stack trace, device model, operating
-            system version, and a non-persistent installation identifier is sent to Google so we
-            can diagnose the problem.
-        </li>
-        <li>
-            <strong>Usage analytics</strong> &mdash; via Firebase Analytics.
-            We collect anonymous, aggregated events such as which level was started or completed,
-            session length, device language, country (derived from IP, not stored), device model,
-            and operating system version. These help us understand which parts of the Game players
-            enjoy and where they get stuck.
-        </li>
-        <li>
-            <strong>Purchase information</strong> &mdash; via Google Play Billing.
-            If you make an in-app purchase, the transaction is processed by Google Play.
-            We receive a purchase token confirming that the purchase succeeded so we can deliver
-            the item, but we do not see or store your payment card details, billing address, or
-            Google account credentials.
-        </li>
-    </ul>
+        <div class="hero-content">
+            <div class="wrap">
+                <img class="hero-logo" src="assets/img/logo.png" alt="Panzo logo" width="92" height="74">
+                <h1 class="outlined">PANZO</h1>
+                <p class="tagline">Top-down tank battle. 100+ handcrafted levels. Free on Android.</p>
+                <div class="hero-cta">
+                    <a class="btn" href="https://play.google.com/store/apps/details?id=com.github.anastr.panzo" rel="noopener">▶ Get it on Google Play</a>
+                    <a class="btn btn--ghost" href="#screenshots">See the battlefield</a>
+                </div>
+                <p class="hero-hint">
+                    <b>Live demo</b> —
+                    <span class="only-keys">drive with <b>WASD</b> · aim with the mouse · click to fire</span>
+                    <span class="only-touch">drag to drive · tap to fire</span>
+                </p>
+            </div>
+        </div>
+    </div>
 
-    <h2>2. How we use the information</h2>
-    <ul>
-        <li>To operate the Game and deliver in-app content you have purchased.</li>
-        <li>To diagnose crashes, fix bugs, and improve performance and stability.</li>
-        <li>To understand how the Game is played in aggregate and decide what to improve next.</li>
-    </ul>
-    <p>We do not sell your information, and we do not use it for advertising profiling.</p>
+    <div class="wrap badges">
+        <span class="badge"><b>100+</b> levels</span>
+        <span class="badge"><b>2+</b> worlds</span>
+        <span class="badge">Plays <b>offline</b></span>
+        <span class="badge"><b>Gamepad</b> ready</span>
+        <span class="badge"><b>4</b> languages</span>
+        <span class="badge">No ads, no account</span>
+    </div>
+</section>
 
-    <h2>3. Permissions</h2>
-    <ul>
-        <li>
-            <strong>Internet</strong> &mdash; required to send crash reports and analytics events,
-            and to communicate with Google Play for purchases.
-        </li>
-    </ul>
+<!-- ============================================================ the game = -->
+<section id="game">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Mission briefing</span>
+            <h2 class="outlined">A tank shooter that fits in one thumb</h2>
+            <p>Panzo is a free 2D top-down tank game for Android. Every level is hand-built: enemy turrets guard the routes,
+               tank patrols wake when you get close, and a single well-aimed shot into a barrel stack can clear a whole
+               position. Drive, aim, shoot — nothing else to learn.</p>
+        </div>
 
-    <h2>4. Third-party services</h2>
-    <p>
-        The Game relies on services provided by Google. Their handling of any data they receive
-        is governed by their own privacy policies:
-    </p>
-    <ul>
-        <li><a href="https://firebase.google.com/support/privacy" rel="noopener" target="_blank">Firebase (Analytics &amp; Crashlytics) Privacy</a></li>
-        <li><a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a></li>
-        <li><a href="https://play.google.com/about/play-terms/" rel="noopener" target="_blank">Google Play Terms of Service</a></li>
-    </ul>
+        <div class="grid grid--3">
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/tank-panzer1.png" alt="Player tank with its gun" loading="lazy"></div>
+                <h3>Twin-stick controls</h3>
+                <p>Left thumb drives, right thumb aims and fires. Choose a dynamic stick that appears wherever you touch,
+                   or fixed sticks pinned to the corners.</p>
+            </article>
 
-    <h2>5. Data retention</h2>
-    <p>
-        Crash reports and analytics events are retained for the default retention periods configured
-        by Firebase (typically up to 14 months for analytics events and 90 days for crash data),
-        after which they are deleted or anonymized by Google. Purchase records are retained by
-        Google Play according to their policies.
-    </p>
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/object-barrel.png" alt="Explosive barrel" loading="lazy"></div>
+                <h3>Barrels that really explode</h3>
+                <p>Every barrel fires 25 blast rays over a 3-metre radius and chains into its neighbours. Park a shot in the
+                   right stack and the whole enemy position goes up with it.</p>
+            </article>
 
-    <h2>6. Children&rsquo;s privacy</h2>
-    <p>
-        The Game is suitable for a general audience and is not specifically directed at children
-        under the age of 13. We do not knowingly collect personal information from children.
-        If you believe a child has provided information through the Game, please contact us so we
-        can remove it.
-    </p>
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/gun-laser.png" alt="Laser gun pickup" loading="lazy"></div>
+                <h3>Weapons you drive over</h3>
+                <p>Roll across a laser gun or a rocket launcher and it is yours for the rest of the level — the laser doubles
+                   your rate of fire, the rocket doubles your punch.</p>
+            </article>
 
-    <h2>7. Your choices</h2>
-    <ul>
-        <li>
-            You can stop all data collection by uninstalling the Game.
-        </li>
-        <li>
-            You can reset or limit the advertising / analytics identifier used by Firebase from
-            your device&rsquo;s system settings (e.g. Settings &rarr; Privacy &rarr; Ads on Android).
-        </li>
-        <li>
-            You can manage or request a refund for in-app purchases directly through your Google
-            Play account.
-        </li>
-    </ul>
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/enemy-rocket.png" alt="Rocket turret enemy" loading="lazy"></div>
+                <h3>Enemies with a plan</h3>
+                <p>Turrets sweep their arc and lock on the moment you enter range. Tank patrols path around cover, close to
+                   firing distance, hold — then walk home if you break contact.</p>
+            </article>
 
-    <h2>8. Security</h2>
-    <p>
-        Data sent by the Game is transmitted over encrypted HTTPS connections to Google&rsquo;s
-        servers. No method of transmission or storage is 100% secure, but we rely on Google&rsquo;s
-        infrastructure to protect the limited data described above.
-    </p>
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/pickup-medkit.png" alt="Medkit pickup" loading="lazy"></div>
+                <h3>Stars, lives and second chances</h3>
+                <p>Finish fast, finish untouched and finish with lives left for three stars. Medkits patch you up mid-fight;
+                   shields soak the next few hits.</p>
+            </article>
 
-    <h2>9. Changes to this policy</h2>
-    <p>
-        We may update this Privacy Policy from time to time. When we do, we will update the
-        &ldquo;Last updated&rdquo; date at the top of this page. Continued use of the Game after a
-        change means you accept the revised policy.
-    </p>
+            <article class="card reveal">
+                <div class="icon"><img src="assets/img/pickup-life.png" alt="Extra life pickup" loading="lazy"></div>
+                <h3>Play anywhere, offline</h3>
+                <p>The whole campaign runs on your phone. No account, no login, no connection needed — and it is light enough
+                   for older devices.</p>
+            </article>
+        </div>
+    </div>
+</section>
 
-    <h2>10. Contact</h2>
-    <p>
-        If you have any questions about this Privacy Policy or how the Game handles data, you can
-        reach the developer at
-        <a href="mailto:anastr244@gmail.com">anastr244@gmail.com</a>.
-    </p>
+<!-- ============================================================== worlds = -->
+<section id="worlds">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Campaign</span>
+            <h2 class="outlined">Worlds to fight through</h2>
+            <p>Each world has its own terrain, cover and enemy mix. Levels are scored out of three stars, and stars are the
+               key to the next world.</p>
+        </div>
 
-    <footer>
-        &copy; 2026 Anas. All rights reserved.
-    </footer>
+        <div class="grid grid--3">
+            <article class="world world--desert reveal">
+                <div class="world-body">
+                    <h3 class="outlined">Desert Storm</h3>
+                    <p class="meta">100+ levels · sand, rock walls and long sight lines</p>
+                    <p class="stars">★★★ three stars a level</p>
+                </div>
+            </article>
+
+            <article class="world world--valley reveal">
+                <span class="lock-tag">100 stars to unlock</span>
+                <div class="world-body">
+                    <h3 class="outlined">Green Valley</h3>
+                    <p class="meta">Tree lines, stone walls, tighter fights</p>
+                    <p class="stars">★★★ three stars a level</p>
+                </div>
+            </article>
+
+            <article class="world world--soon locked reveal">
+                <span class="lock-tag">In development</span>
+                <div class="world-body">
+                    <h3 class="outlined">Next world</h3>
+                    <p class="meta">New terrain and new enemy types</p>
+                    <p class="stars">Coming soon</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================= arsenal = -->
+<section id="arsenal">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Arsenal</span>
+            <h2 class="outlined">Guns and supplies</h2>
+            <p>You start every level with the standard gun. What you find on the floor decides how the fight goes.</p>
+        </div>
+
+        <div class="grid grid--4">
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/gun-normal.png" alt="Standard tank gun" loading="lazy"></div>
+                <span class="role">Standard issue</span>
+                <h3>Normal Gun</h3>
+                <ul class="stats">
+                    <li>Damage <b>200</b></li>
+                    <li>Cooldown <b>1.0 s</b></li>
+                    <li>Sustained <b>200 dps</b></li>
+                </ul>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/gun-laser.png" alt="Laser gun pickup" loading="lazy"></div>
+                <span class="role">Pickup</span>
+                <h3>Laser Gun</h3>
+                <ul class="stats">
+                    <li>Damage <b>300</b></li>
+                    <li>Cooldown <b>0.5 s</b></li>
+                    <li>Sustained <b>600 dps</b></li>
+                </ul>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/gun-rocket.png" alt="Rocket launcher pickup" loading="lazy"></div>
+                <span class="role">Pickup</span>
+                <h3>Rocket Gun</h3>
+                <ul class="stats">
+                    <li>Damage <b>450</b></li>
+                    <li>Cooldown <b>1.4 s</b></li>
+                    <li>Sustained <b>~320 dps</b></li>
+                </ul>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/object-barrel.png" alt="Explosive barrel" loading="lazy"></div>
+                <span class="role">Battlefield tool</span>
+                <h3>Barrel</h3>
+                <ul class="stats">
+                    <li>Blast radius <b>3 m</b></li>
+                    <li>Rays <b>25</b></li>
+                    <li>Chains <b>yes</b></li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="grid grid--3" style="margin-top:20px">
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/pickup-medkit.png" alt="Medkit" loading="lazy"></div>
+                <h3>Medkit</h3>
+                <p>Instant repair, capped at full health. Usually parked exactly where the shooting is worst.</p>
+            </article>
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/pickup-shield.png" alt="Shield" loading="lazy"></div>
+                <h3>Shield</h3>
+                <p>A bubble that absorbs damage before it touches your health bar, with its own silver bar under it.</p>
+            </article>
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/pickup-life.png" alt="Extra life" loading="lazy"></div>
+                <h3>Extra life</h3>
+                <p>Destroyed with lives left? You come straight back into the fight instead of restarting the level.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================= enemies = -->
+<section id="enemies">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Know your targets</span>
+            <h2 class="outlined">The opposition</h2>
+            <p>Five enemy types, each with its own health, damage and behaviour. Clearing a level means destroying every
+               one of them.</p>
+        </div>
+
+        <div class="grid grid--3">
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/enemy-cannon.png" alt="Cannon turret enemy" loading="lazy"></div>
+                <span class="role">Turret · static</span>
+                <h3>Cannon</h3>
+                <p>Sweeps its arc, locks on at about 6 tiles. The bread-and-butter guard post.</p>
+                <ul class="stats">
+                    <li>Health <b>500</b></li>
+                    <li>Damage <b>100</b> / 1.2 s</li>
+                </ul>
+                <div class="meter"><i style="width:42%"></i></div>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/enemy-rocket.png" alt="Rocket turret enemy" loading="lazy"></div>
+                <span class="role">Turret · static</span>
+                <h3>Rocket</h3>
+                <p>Out-ranges you at ~7 tiles and hits harder than anything else — but aims slowly. Strafe and close in.</p>
+                <ul class="stats">
+                    <li>Health <b>1200</b></li>
+                    <li>Damage <b>450</b> / 1.4 s</li>
+                </ul>
+                <div class="meter"><i style="width:100%"></i></div>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/tank-enemy.png" alt="Enemy panzer tank" loading="lazy"></div>
+                <span class="role">Mobile · balanced</span>
+                <h3>Panzer</h3>
+                <p>Wakes at ~11 tiles, paths around cover, holds at ~5 tiles and shoots. Loses interest if you leave.</p>
+                <ul class="stats">
+                    <li>Health <b>1100</b></li>
+                    <li>Damage <b>200</b> / 1.0 s</li>
+                    <li>Speed <b>1.3 m/s</b></li>
+                </ul>
+                <div class="meter"><i style="width:92%"></i></div>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/tank-panzer2.png" alt="Panzer 2 heavy tank" loading="lazy"></div>
+                <span class="role">Mobile · heavy</span>
+                <h3>Panzer 2</h3>
+                <p>The bruiser. Slowest of the three, but the most health and the heaviest shell.</p>
+                <ul class="stats">
+                    <li>Health <b>1200</b></li>
+                    <li>Damage <b>250</b> / 1.2 s</li>
+                    <li>Speed <b>1.2 m/s</b></li>
+                </ul>
+                <div class="meter"><i style="width:100%"></i></div>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/tank-panzer3.png" alt="Panzer 3 fast tank" loading="lazy"></div>
+                <span class="role">Mobile · harasser</span>
+                <h3>Panzer 3</h3>
+                <p>Fast and fast-firing. Comes at you first and keeps the pressure on while the heavies arrive.</p>
+                <ul class="stats">
+                    <li>Health <b>1000</b></li>
+                    <li>Damage <b>150</b> / 0.9 s</li>
+                    <li>Speed <b>1.4 m/s</b></li>
+                </ul>
+                <div class="meter"><i style="width:83%"></i></div>
+            </article>
+
+            <article class="card unit reveal">
+                <div class="sprite"><img src="assets/img/tank-panzer1.png" alt="Player tank" loading="lazy"></div>
+                <span class="role">You</span>
+                <h3>Your tank</h3>
+                <p>Twice as fast as anything the enemy fields, which is the whole trick: back-pedal, circle, keep firing.</p>
+                <ul class="stats">
+                    <li>Health <b>1100</b></li>
+                    <li>Damage <b>200</b> / 1.0 s</li>
+                    <li>Speed <b>2.6 m/s</b></li>
+                </ul>
+                <div class="meter meter--player"><i style="width:92%"></i></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ========================================================= screenshots = -->
+<section id="screenshots">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Screenshots</span>
+            <h2 class="outlined">Straight from the battlefield</h2>
+            <p>Real levels from the campaign, shown at the same zoom you play at.</p>
+        </div>
+
+        <div class="shots">
+            <figure class="shot reveal">
+                <img src="assets/img/shot-desert-battle.jpg" width="1632" height="735" loading="lazy"
+                     alt="Panzo gameplay in Desert Storm: the player tank firing at rocket turrets and enemy panzers">
+                <figcaption>Desert Storm — fifteen targets, one tank</figcaption>
+            </figure>
+            <figure class="shot reveal">
+                <img src="assets/img/shot-green-valley.jpg" width="1632" height="735" loading="lazy"
+                     alt="Panzo gameplay in Green Valley: grass terrain with tree lines, stone walls and an enemy tank">
+                <figcaption>Green Valley — cover changes everything</figcaption>
+            </figure>
+            <figure class="shot reveal">
+                <img src="assets/img/shot-barrel-trap.jpg" width="1632" height="735" loading="lazy"
+                     alt="A wall of explosive barrels guarding two cannon turrets in Panzo">
+                <figcaption>Barrel trap — shoot the stack, not the turret</figcaption>
+            </figure>
+            <figure class="shot reveal">
+                <img src="assets/img/shot-night-raid.jpg" width="1632" height="735" loading="lazy"
+                     alt="A dark Panzo level lit only by the player tank's headlight">
+                <figcaption>Night raid — your headlight is all you get</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================ controls = -->
+<section id="controls">
+    <div class="wrap">
+        <div class="grid grid--2">
+            <div class="reveal">
+                <span class="eyebrow">Controls</span>
+                <h2 class="outlined">Touch, or a real controller</h2>
+                <p>Panzo was built thumbs-first, then given full gamepad support: plug in or pair a controller and the
+                   on-screen sticks step aside.</p>
+                <ul class="stats" style="max-width:460px">
+                    <li>Dynamic sticks <b>appear where you touch</b></li>
+                    <li>Static sticks <b>pinned to the corners</b></li>
+                    <li>Gamepad <b>left drives · right aims</b></li>
+                    <li>Buttons <b>rebindable</b></li>
+                    <li>Deadzones &amp; vibration <b>adjustable</b></li>
+                    <li>Languages <b>EN · العربية · हिन्दी · اردو</b></li>
+                </ul>
+            </div>
+
+            <div class="panel reveal">
+                <h3>In development</h3>
+                <p style="color:#5a4326">Two features are already built into the game and will be switched on in a coming
+                   update:</p>
+                <div class="grid grid--2" style="margin-top:16px">
+                    <div>
+                        <h4 style="margin-bottom:.3em;color:#412c17">Garage &amp; skins</h4>
+                        <p style="color:#5a4326;font-size:.92rem">Five rarity tiers of tank paint — Default, Rare, Epic,
+                           Legendary and Mythic — plus team colours.</p>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom:.3em;color:#412c17">Online multiplayer</h4>
+                        <p style="color:#5a4326;font-size:.92rem">Arena deathmatch with a live kill feed and a scoreboard
+                           for kills, deaths and damage.</p>
+                    </div>
+                </div>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+                    <img src="assets/img/skin-rare.png" alt="Rare tank skin" width="120" loading="lazy" style="width:96px">
+                    <img src="assets/img/skin-epic.png" alt="Epic tank skin" width="120" loading="lazy" style="width:96px">
+                    <img src="assets/img/skin-legendary.png" alt="Legendary tank skin" width="120" loading="lazy" style="width:96px">
+                    <img src="assets/img/skin-mythic.png" alt="Mythic tank skin" width="120" loading="lazy" style="width:96px">
+                </div>
+                <p style="margin-top:10px">
+                    <span class="rarity rare">Rare</span>
+                    <span class="rarity epic">Epic</span>
+                    <span class="rarity legendary">Legendary</span>
+                    <span class="rarity mythic">Mythic</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================= FAQ = -->
+<section id="faq">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <span class="eyebrow">Questions</span>
+            <h2 class="outlined">Frequently asked</h2>
+        </div>
+
+        <div class="faq reveal">
+            <details open>
+                <summary>Is Panzo free to play?</summary>
+                <div class="faq-body"><div><p>Yes. Panzo is free to download and every level is included. Optional in-app items — a laser gun, a shield
+                   or an extra life — can be bought for a single level, but the whole campaign can be finished without
+                   spending anything.</p></div></div>
+            </details>
+            <details>
+                <summary>Does Panzo work offline?</summary>
+                <div class="faq-body"><div><p>Yes. The single-player campaign runs entirely on your device, so you can play on a plane, on the metro or
+                   with mobile data off.</p></div></div>
+            </details>
+            <details>
+                <summary>How many levels are there?</summary>
+                <div class="faq-body"><div><p>More than 100 handcrafted levels across multiple worlds, with more in development. Each
+                   level is scored from one to three stars, and Green Valley unlocks once you have earned enough stars
+                   in Desert Storm.</p></div></div>
+            </details>
+            <details>
+                <summary>Can I play with a gamepad?</summary>
+                <div class="faq-body"><div><p>Yes. Panzo supports Bluetooth and USB controllers: the left stick drives, the right stick aims and fires.
+                   Buttons are rebindable, stick deadzones are adjustable and vibration can be turned off.</p></div></div>
+            </details>
+            <details>
+                <summary>Which languages are supported?</summary>
+                <div class="faq-body"><div><p>English, Arabic, Hindi and Urdu, including full right-to-left layout for Arabic and Urdu.</p></div></div>
+            </details>
+            <details>
+                <summary>What does Panzo need to run?</summary>
+                <div class="faq-body"><div><p>Android 6.0 (Marshmallow) or newer. It is a lightweight 2D game built on libGDX, so it runs smoothly on
+                   older and low-end phones too.</p></div></div>
+            </details>
+            <details>
+                <summary>Is there a multiplayer mode?</summary>
+                <div class="faq-body"><div><p>Online arena multiplayer is built and being tested, but it is not switched on in the public build yet.
+                   The current release is the single-player campaign.</p></div></div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================== get it = -->
+<section id="get" class="cta-band">
+    <div class="wrap">
+        <div class="panel reveal">
+            <img src="assets/img/logo.png" alt="" width="86" height="69" style="margin:0 auto 14px" loading="lazy">
+            <h2>Start the campaign</h2>
+            <p>100+ levels, no ads between them, no account to create. Just a tank, a gun and a lot of barrels.</p>
+            <a class="btn btn--red" href="https://play.google.com/store/apps/details?id=com.github.anastr.panzo" rel="noopener">▶ Get Panzo on Google Play</a>
+        </div>
+    </div>
+</section>
+
 </main>
+
+<!-- ============================================================== footer = -->
+<footer>
+    <div class="wrap">
+        <div class="foot-grid">
+            <div>
+                <h4>Panzo</h4>
+                <p style="margin:0">A free top-down tank battle game for Android, built with libGDX by an independent
+                   developer.</p>
+            </div>
+            <div>
+                <h4>Game</h4>
+                <ul>
+                    <li><a href="#worlds">Worlds &amp; levels</a></li>
+                    <li><a href="#arsenal">Arsenal</a></li>
+                    <li><a href="#enemies">Enemies</a></li>
+                    <li><a href="#screenshots">Screenshots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>More</h4>
+                <ul>
+                    <li><a href="privacy/">Privacy policy</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="https://play.google.com/store/apps/details?id=com.github.anastr.panzo" rel="noopener">Google Play</a></li>
+                    <li><a href="mailto:anastr244@gmail.com">Contact the developer</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="foot-bottom">
+            <span>© <span id="year">2026</span> Anas Altair. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

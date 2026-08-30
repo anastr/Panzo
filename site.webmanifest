@@ -1,0 +1,13 @@
+{
+  "name": "Panzo — Tank Battle Game",
+  "short_name": "Panzo",
+  "description": "Free top-down tank battle game for Android: 100+ handcrafted levels, exploding barrels, laser and rocket pickups.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120d07",
+  "theme_color": "#412c17",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
